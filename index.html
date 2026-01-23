@@ -4,106 +4,152 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi primera landing page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
 </head>
 <body>
-    <header>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="./mediaqueries.css">
+    <header id="contenedor">
+  <header id="contenedor">
 
-    <section id="contenedor">
-    <a class="navbar-brand_" href="#">
-        <img id="logo" src="./logoOficial.png.png" >
-        </a>
-        <div class="navbar-brand_ img"></div>
-        <div class="navbar-brand"></div>
+  <!-- Logo -->
+  <a class="navbar-brand" href="#">
+    <img class="config-icon" src="./assets/logo1-removebg-preview.png" alt="">
+  </a>
 
-        <label for="menu-hamburguesa" class="menu-label">
-          <img src="./menu.png" alt="">
-        </label>
-        <input type="checkbox" id="menu-toggle">
-    <div class="container">
-    <div class="ul">
-        <ul class="navbar-list">
-            <li><a href="#" >Inicio</a></li>
-            <li><a href="#" >Servicios</a></li>
-            <li><a href="#" >Clientes</a></li>
-            <li><a href="#" >Contacto</a></li>
-          </ul>
-    </div>
-    </div>
-  </div>
+  <!-- Toggle -->
+  <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="menu-label">
+    ☰
+  </label>
 
-<section class="padre"></section>
+  <!-- Menú -->
+  <nav class="navbar">
+    <ul class="navbar-list">
+      <li><a href="#portada">Home</a></li>
+      <li><a href="#parrafo">Services</a></li>
+      <li><a href="#ventajas">Clients</a></li>
+      <li><a href="#contacto">Contact</a></li>
+    </ul>
+  </nav>
+
+</header>
+
+
 
 
 <div class="linea-divisora"></div>
 </section>
 </header>
 <main>
-    <section id="portadaUno"></section>
-    <section id="portada">
-        <div class="portada-info">
-            <h1>Bienvenidos a mi Landing Page</h1>
-            <p>
-              Mi nombre es Lucrecia Carradore,  soy estudiante de programación y esta es mi Landing Page.
-            </p>
-          </div>
-    <section id="botones">
-          <div class="botones-portada">
-            <button class="boton-portada">Leer más sobre mi</button>
-            <button class="boton">Leer más</button>
-            </div>
-    </section>
-          <div class="portada-img">
-            <img src="./imagenprogramacion.png" alt="">
-            <div class="portada-img-info">
-    </section>
-    </section>
-    <section id="parrafo">
-        <p>Conocimientos en HTML y CSS. Trabajar hasta lograr lo que queremos es nuestro eslógan.
-            Paciencia, tolerancia y buen trato hacia mi compañero de trabajo es lo primero.
-            ¡Lo demás es cuestión de disfrutar! </p>
-    </section>
-    <section class="ventajas">
-      <div class="ventajeras">
-      <h2>Nuestras ventajas</h2>
-      <p>En este segmento vamos a hablar de por qué debería elegirnos:</p>
-    </div>
-    <section class="card">
-      <img src="./candado (1).png" alt="">
-      <h3>Aseguramos la usabilidad de su Sitio web</h3>
-      <p>El exito de su página depende de como el usuario interactúe con ella. Nosotros le garantizamos aportes creativos y la mantención al día de la página.</p>
-    </section>
-    <section class="cardUno">
-      <img src="./apoyar.png" alt="">
-      <h3>Nosotros nos encargamos de todo</h3>
-      <p>Somos la mejor opción. Nosotros nos encargamos de todo, desde el diseño hasta el desarrollo y la gestión de contenido para que no tenga que preocuparse por nada. El éxito de su página, es nuestro éxito.</p>
-    </section>
-    <section class="cardDos">
-      <img src="./hucha.png" alt="">
-      <h3>Ahorras tiempo y dinero</h3>
-      <p>Podemos ayudarte a ahorrar tiempo y dinero al optimizar tu flujo de trabajo y al realizar tareas de rutina que ayudarán a que su negocio crezca sin problemas.</p>
-    </section>
-  </section>
-  <section class="contacto">
-    <h4>Contactanos:</h4>
-    <h5><b>Lucrecia Carradore</b></h5>
-    <img src="./ubicacion.png" alt="">
-    <p>La Rioja, Argentina</p>
-    <img src="./correo-electronico.png" alt="">
-    <p>lucreciacarradore@gmail.com</p>
-    <img src="./llamada-telefonica.png" alt="">
-    <p>+54- 380 422-1663</p>
+<section id="portada">
+  <div class="portada-left">
+    <h1>Designing and developing web experiences</h1>
+    <p>
+      A frontend developer creates functional, clear, and user-focused websites.
+    </p>
 
+    <div class="botones-portada">
+      <button class="boton-portada">View my work</button>
+      <button class="boton">Contact me</button>
+    </div>
+  </div>
+
+  <div class="portada-img">
+    <img src="./assets/imagenprogramacion.png" alt="">
+  </div>
+</section>
+
+    <section id="parrafo">
+        <p>I work with HTML, CSS, and JavaScript, focusing on creating intuitive,
+  accessible, and visually appealing interfaces.
+  I believe in responsible work, clear communication, and continuous growth.</p>
+    </section>
+    <section id="ventajas">
+      <div class="ventajeras">
+      <h2>Why choose my services?</h2>
+      <p>These are some of the benefits of working with me:</p>
+    </div>
+
+  <section class="card-oficial">
+      <div class="card">
+      <i class="fa-solid fa-user-check"></i>
+      <h3>User-centered design</h3>
+      <p> Every website is designed to offer a simple, clear, and smooth user experience.
+  A great experience is key to a successful product.</p>
+  </div>
+  <div class="card">
+      <i class="fa-solid fa-layer-group"></i>
+      <h3>Complete web solutions</h3>
+      <p>I handle both design and development,
+  taking care of every detail to deliver a professional and functional result.</p>
+  </div>
+  <div class="card">
+      <i class="fa-solid fa-bolt"></i>
+      <h3>Efficiency and optimization</h3>
+      <p>I build lightweight, well-structured, and optimized websites,
+  helping you save time, improve performance, and simplify maintenance.</p>
+  </div>
   </section>
-  <section class="maps">
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1900.6213269790042!2d-66.89405467723951!3d-29.430102342122062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9427d9873396f7e5%3A0x3e1c9c348972c7ca!2sLa%20Rioja!5e0!3m2!1ses-419!2sar!4v1702646619605!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-  </section>
+    </section>
+
+
+  <section id="contacto">
+    <div class="contacto-left">
+    <h4>Contact</h4>
+    <form class="form-contact" action="">
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <textarea name="message" rows="5" placeholder="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <div class="maps">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1900.6213269790042!2d-66.89405467723951!3d-29.430102342122062!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9427d9873396f7e5%3A0x3e1c9c348972c7ca!2sLa%20Rioja!5e0!3m2!1ses-419!2sar!4v1702646619605!5m2!1ses-419!2sar" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
 </main>
+
+
 <footer> 
-  <div class="logoUno">
-    <img src="./logolc.png.png" alt="">
+  <div class="logo2">
+    <img src="./assets/logo2-removebg-preview.png" alt="">
+  </div>
+  <div class="dato">
+    <h5><b>Agustin Martinez</b></h5>
+    <i class="fa-solid fa-location-dot icon"></i>
+    <p>La Rioja, Argentina</p>
+    <i class="fa-solid fa-envelope icon"></i>
+    <p>agustinmartinez@gmail.com</p>
+    <i class="fa-solid fa-phone icon"></i>
+    <p>+54 380 421-1953</p>
+  </div>
+  <div class="dato2">
+    <p>Home</p>
+    <p>Services</p>
+    <p>Clients</p>
+    <p>Contact</p>
   </div>
 </footer>
+
 </body>
+
 </html>
+
+    <!--<h5><b>Ignacio Olivas</b></h5>
+    <img src="./assets/ubicacion.png" alt="">
+    <p>La Rioja, Argentina</p>
+    <img src="./assets/correo-electronico.png" alt="">
+    <p>ignacioolivas@gmail.com</p>
+    <img src="./assets/llamada-telefonica.png" alt="">
+    <p>+54 380 421-1953</p>
+  </section>-->
